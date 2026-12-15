@@ -1,0 +1,99 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+  ],
+  "type": [
+    "VerifiableCredential",
+    "CredSealCredential"
+  ],
+  "id": "urn:uuid:8426623d-7f04-4450-bbb2-8eb6513b8f2f",
+  "name": "Bachelor of Science in Nursing",
+  "issuer": {
+    "id": "did:pkh:eip155:31337:0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+    "name": "Westbrook College of Nursing"
+  },
+  "validFrom": "2026-12-15T15:46:34.652Z",
+  "credentialSubject": {
+    "name": "Ana Lima",
+    "degree": "Bachelor of Science in Nursing",
+    "major": "Nursing",
+    "gpa": "3.9 / 4.0",
+    "graduationDate": "2024-05-20",
+    "licenseEligible": "Yes",
+    "dateOfBirth": "2002-01-27"
+  },
+  "proof": {
+    "type": "CredSealMerkleAnchor2026",
+    "chainId": 31337,
+    "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "batchRoot": "0x9db76cc41b65708079f3846e80927f0ef061aad827421c6d307507c665704ff6",
+    "batchProof": [],
+    "fieldRoot": "0xee8f602ed25c2319e33982ac9a05dbc4b4bf188addf6cd96a65c84152dba1d08",
+    "fieldOrder": [
+      "name",
+      "degree",
+      "major",
+      "gpa",
+      "graduationDate",
+      "licenseEligible",
+      "dateOfBirth"
+    ],
+    "disclosures": {
+      "name": {
+        "salt": "0xf4077c2bcfed2505aa227d34933abf98",
+        "proof": [
+          "0xf6ba20c3db9c35d99921a703a414959854d712344898c2b20b93ae6915144e3a",
+          "0x1f7ad812ac052da8541c54a1d0a210e1262b11af6d49a266a2e257cdc4f1a97e",
+          "0x22eadb533372e0fa1cdfe88e7a840d32f19085010d50dc2912f973137dfbe2e9"
+        ]
+      },
+      "degree": {
+        "salt": "0xa50ff8f9889e8abc0382d0b3e1c4cd7f",
+        "proof": [
+          "0xc46870e544b06009c29a8def0b6af7a310b1e9131563e3b5cbece8a81e0ca207",
+          "0x1f7ad812ac052da8541c54a1d0a210e1262b11af6d49a266a2e257cdc4f1a97e",
+          "0x22eadb533372e0fa1cdfe88e7a840d32f19085010d50dc2912f973137dfbe2e9"
+        ]
+      },
+      "major": {
+        "salt": "0x1c1a2afeeb39295a72ca9db9f32f1cd1",
+        "proof": [
+          "0x27dc9235f5ff7f941de4c29d197c773de88ad32b5ff89ad700dd0fdad5e1f1c2",
+          "0x0bcc42ec724af7aa624d5715143ce8cc9ef25bc0fe592f5cc2aa0c6e7b5a6627",
+          "0x22eadb533372e0fa1cdfe88e7a840d32f19085010d50dc2912f973137dfbe2e9"
+        ]
+      },
+      "gpa": {
+        "salt": "0xc159909054f17cc7f5aa6641f478b9c2",
+        "proof": [
+          "0xd72eb60379af37032cc1b203c8695f86fa0d33091d685eb037d73dada8a79f0a",
+          "0x0bcc42ec724af7aa624d5715143ce8cc9ef25bc0fe592f5cc2aa0c6e7b5a6627",
+          "0x22eadb533372e0fa1cdfe88e7a840d32f19085010d50dc2912f973137dfbe2e9"
+        ]
+      },
+      "graduationDate": {
+        "salt": "0x06ccda147bb10f6139107d30b8bf508b",
+        "proof": [
+          "0x4f81ea4a0ea8e54c9767c1e0c4ef5831b91e4befe310c2f0495fdb148e10e3c9",
+          "0x1ebc93bfbb5e26e50c34aac276221701747f46770413c2c34e9f9723ce840876",
+          "0xf8f82463d124ac75cd93f6e16d5e419aa8ca20fb83a58e5be3de3d48f466fe66"
+        ]
+      },
+      "licenseEligible": {
+        "salt": "0xdc718a31c0e503461d3bff81fc984cbe",
+        "proof": [
+          "0x0e7442c469f2d0f13257cd78ddb3a4935d27b35af6b2539f882f156738cf6377",
+          "0x1ebc93bfbb5e26e50c34aac276221701747f46770413c2c34e9f9723ce840876",
+          "0xf8f82463d124ac75cd93f6e16d5e419aa8ca20fb83a58e5be3de3d48f466fe66"
+        ]
+      },
+      "dateOfBirth": {
+        "salt": "0x31a3b438e5e64558e6196d7bf0468781",
+        "proof": [
+          "0x1806ddc387935efc8c5a5b37bec9d707e70ae6f32cbcd9389cab177cdd67c4ce",
+          "0xf8f82463d124ac75cd93f6e16d5e419aa8ca20fb83a58e5be3de3d48f466fe66"
+        ]
+      }
+    }
+  }
+}

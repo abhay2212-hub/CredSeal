@@ -1,0 +1,4 @@
+name,email,degree,major,gpa,graduationDate,studentId,dateOfBirth
+Aditi Rao,aditi.rao@example.com,Bachelor of Technology,Computer Science & Engineering,8.64 / 10,2026-12-20,REG-2022-1101,2004-01-09
+Rahul Verma,rahul.verma@example.com,Bachelor of Technology,Electronics & Communication,7.92 / 10,2026-12-20,REG-2022-1102,2003-10-30
+"Fernandes, Maria",maria.f@example.com,Bachelor of Technology,Mechanical Engineering,9.12 / 10,2026-12-20,REG-2022-1103,2004-06-17

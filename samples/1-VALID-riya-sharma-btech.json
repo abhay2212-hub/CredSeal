@@ -1,0 +1,102 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+  ],
+  "type": [
+    "VerifiableCredential",
+    "CredSealCredential"
+  ],
+  "id": "urn:uuid:535f3b34-0ad9-421b-a043-800595b978e0",
+  "name": "Bachelor of Technology",
+  "issuer": {
+    "id": "did:pkh:eip155:31337:0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "name": "Meridian State University"
+  },
+  "validFrom": "2026-12-15T15:46:34.561Z",
+  "credentialSubject": {
+    "name": "Riya Sharma",
+    "degree": "Bachelor of Technology",
+    "major": "Computer Science & Engineering",
+    "gpa": "8.72 / 10",
+    "graduationDate": "2026-06-15",
+    "studentId": "MSU-2022-0417",
+    "dateOfBirth": "2004-03-11"
+  },
+  "proof": {
+    "type": "CredSealMerkleAnchor2026",
+    "chainId": 31337,
+    "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "batchRoot": "0x3ad770e3a62860b7bb8d004b3b1995efb228777dff3a49bfd637aacbf7b60049",
+    "batchProof": [
+      "0xe8ad903ea206a7eba0551f3a727597e3358b1366d65576a4bd0ef6367c6208d8",
+      "0x2bb414637ba350ffbfac0569b99984e93a2c854337d6a1cd2bd6cc648b77fab8"
+    ],
+    "fieldRoot": "0x092656b6abcfffa0ddf3a1f689849743a5564050d3bd236f4f8edf2986f84801",
+    "fieldOrder": [
+      "name",
+      "degree",
+      "major",
+      "gpa",
+      "graduationDate",
+      "studentId",
+      "dateOfBirth"
+    ],
+    "disclosures": {
+      "name": {
+        "salt": "0xc669dd22282b6244adf63c69bdb6745b",
+        "proof": [
+          "0x16c7fb3a476de28912542d5e35ebdca28ddd1f2c3e39c3786a6bbce4f160f775",
+          "0x95ad34d9b40965ed8430b36ddeeffd5a40fe391071dab1c482d5b26d8dd96636",
+          "0x9b29d672b5ae503958578ab2434beed510c9c794b7107169df52a0666afcf6c1"
+        ]
+      },
+      "degree": {
+        "salt": "0x0780397f44a8fddac7956721e46d7295",
+        "proof": [
+          "0x909c4680b824efc4e9e4a4f5aa88ca02e5d4cf87b8f60aa7a8e3a2325a6052cd",
+          "0x95ad34d9b40965ed8430b36ddeeffd5a40fe391071dab1c482d5b26d8dd96636",
+          "0x9b29d672b5ae503958578ab2434beed510c9c794b7107169df52a0666afcf6c1"
+        ]
+      },
+      "major": {
+        "salt": "0x0d8aa72814059bca8e71d6805adf06d3",
+        "proof": [
+          "0xc1986b8494370d764d4ebf0f4ed9419acb1cd08cb8a1428a642b0492a6c34ac0",
+          "0x72da219abe824c4606fb9b0469e5aa3f32c22aa65f91f58582a31a967c7e50c5",
+          "0x9b29d672b5ae503958578ab2434beed510c9c794b7107169df52a0666afcf6c1"
+        ]
+      },
+      "gpa": {
+        "salt": "0x5f8ca08c08725d49a898f8ac02b59dfc",
+        "proof": [
+          "0xc1eacaac2b0865b0d97e8be4917c843c42c4a82bb5912297f7027f04f19ccbd8",
+          "0x72da219abe824c4606fb9b0469e5aa3f32c22aa65f91f58582a31a967c7e50c5",
+          "0x9b29d672b5ae503958578ab2434beed510c9c794b7107169df52a0666afcf6c1"
+        ]
+      },
+      "graduationDate": {
+        "salt": "0x3c186a0e0e8aa09dc6f6cf0c715edb9c",
+        "proof": [
+          "0x94253fa8a97d564797c4ecf961136b59c9eac4e3e02304677a28ec30a290a883",
+          "0x9d99f64f6359141824c899d9a01aeb3168042ae8751dc1305374f9fc9f347e70",
+          "0x67e3f2169bb5a5b1e94d51fce5d061ee0a5c418db510b0aac82e4efb1387e076"
+        ]
+      },
+      "studentId": {
+        "salt": "0x6cd2c22bd0950dfcb7901b5b2a8429d3",
+        "proof": [
+          "0x1c65e7a52dbf241c1840b6ed66143d4ad5029aab08867f2403e7a78559777d95",
+          "0x9d99f64f6359141824c899d9a01aeb3168042ae8751dc1305374f9fc9f347e70",
+          "0x67e3f2169bb5a5b1e94d51fce5d061ee0a5c418db510b0aac82e4efb1387e076"
+        ]
+      },
+      "dateOfBirth": {
+        "salt": "0x852149476d0a308aa43444f7dc3dc4a9",
+        "proof": [
+          "0x79a2f0fee72490485240da0d92f8fa24a1e8888f46695b9600efdca75175fc69",
+          "0x67e3f2169bb5a5b1e94d51fce5d061ee0a5c418db510b0aac82e4efb1387e076"
+        ]
+      }
+    }
+  }
+}

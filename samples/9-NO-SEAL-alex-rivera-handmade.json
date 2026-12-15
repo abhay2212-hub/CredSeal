@@ -1,0 +1,17 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+  ],
+  "type": [
+    "VerifiableCredential"
+  ],
+  "issuer": {
+    "name": "Sample Tech Institute"
+  },
+  "credentialSubject": {
+    "name": "Alex Rivera",
+    "degree": "Bachelor of Science",
+    "major": "Computer Science",
+    "gpa": "3.6 / 4.0"
+  }
+}

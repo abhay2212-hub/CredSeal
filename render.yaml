@@ -1,0 +1,22 @@
+# One-click deploy on Render (render.com): New → Blueprint → point at this repo.
+services:
+  - type: web
+    name: credseal
+    runtime: docker
+    plan: starter            # a persistent disk needs a paid plan; without it, set PINATA_JWT so data lives on IPFS
+    healthCheckPath: /api/health
+    disk:
+      name: credseal-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: PUBLIC_URL      # e.g. https://credseal.onrender.com  (claim links must point here)
+        sync: false
+      - key: SITE_ADMINS     # your wallet address(es); only they can set the first registry per network
+        sync: false
+      - key: PINATA_JWT      # optional: pin to public IPFS
+        sync: false
+      - key: SMTP_URL        # optional: smtps://user:pass@smtp.provider.com:465 to send real emails
+        sync: false
+      - key: MAIL_FROM       # e.g. "CredSeal <no-reply@yourdomain.org>"
+        sync: false

@@ -1,0 +1,38 @@
+{
+  "name": "credseal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CredSeal - tamper-proof, privacy-preserving academic credentials with an on-chain accreditation trust chain",
+  "scripts": {
+    "compile": "hardhat compile && node scripts/export-abi.js",
+    "test": "hardhat test",
+    "chain": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "web": "vite web",
+    "build": "hardhat compile && node scripts/export-abi.js && vite build web",
+    "dev": "node scripts/dev.js",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "server": "node --env-file-if-exists=.env server/index.js",
+    "start": "node --env-file-if-exists=.env server/index.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "hardhat": "^2.22.17",
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4",
+    "express": "^4.22.3",
+    "jsqr": "^1.4.0",
+    "nodemailer": "^6.10.1",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  }
+}

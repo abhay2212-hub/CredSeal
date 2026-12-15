@@ -1,0 +1,102 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+  ],
+  "type": [
+    "VerifiableCredential",
+    "CredSealCredential"
+  ],
+  "id": "urn:uuid:83f973cf-8c54-4843-b4f7-a8b9aecb9647",
+  "name": "Bachelor of Technology",
+  "issuer": {
+    "id": "did:pkh:eip155:31337:0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "name": "Meridian State University"
+  },
+  "validFrom": "2026-12-15T15:46:34.561Z",
+  "credentialSubject": {
+    "name": "Karan Mehta",
+    "degree": "Bachelor of Technology",
+    "major": "Electrical Engineering",
+    "gpa": "7.10 / 10",
+    "graduationDate": "2026-06-15",
+    "studentId": "MSU-2022-0533",
+    "dateOfBirth": "2003-12-01"
+  },
+  "proof": {
+    "type": "CredSealMerkleAnchor2026",
+    "chainId": 31337,
+    "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "batchRoot": "0x3ad770e3a62860b7bb8d004b3b1995efb228777dff3a49bfd637aacbf7b60049",
+    "batchProof": [
+      "0x38960b6b0567cd57258783d6c3e269c76efecd8589a4e8b38c37b9c42cb3a070",
+      "0x2bb414637ba350ffbfac0569b99984e93a2c854337d6a1cd2bd6cc648b77fab8"
+    ],
+    "fieldRoot": "0x15a6d82bf3a86b001e7826b49d7389569cff71946c221ce74baa12f1778043a5",
+    "fieldOrder": [
+      "name",
+      "degree",
+      "major",
+      "gpa",
+      "graduationDate",
+      "studentId",
+      "dateOfBirth"
+    ],
+    "disclosures": {
+      "name": {
+        "salt": "0x0f301a5a8e24e7809c44621a303f5c3d",
+        "proof": [
+          "0x11b5c5c1560b98576e79a4565a1427d60ff7f4f033bdf610199195e8b116c278",
+          "0x500cc231e0ecd9e0778611e1a4aee84653e4c83f111067029a0bc0862ee90062",
+          "0x85b8914daa79f5d21bfde91a9d08712ed7ff263eebc836bd491d5f03aad05556"
+        ]
+      },
+      "degree": {
+        "salt": "0xde9cb2fc3681ce8f7c3b39c448531b81",
+        "proof": [
+          "0x60a81abaa27155eb7a398dcd271b845c362d2ecf93ed318c07c1a3363d265c47",
+          "0x500cc231e0ecd9e0778611e1a4aee84653e4c83f111067029a0bc0862ee90062",
+          "0x85b8914daa79f5d21bfde91a9d08712ed7ff263eebc836bd491d5f03aad05556"
+        ]
+      },
+      "major": {
+        "salt": "0xb18efe6537963bb110a7b8b33b95e5fc",
+        "proof": [
+          "0x077273ab11f2a9cf3650e6310fb61f56b597061e59f3338b3e3f08158f7bfa32",
+          "0xcc05588c1d52fa9379bc08ae11f4bc28a2c22069ad4e1a91c56d64dd2ff52d85",
+          "0x85b8914daa79f5d21bfde91a9d08712ed7ff263eebc836bd491d5f03aad05556"
+        ]
+      },
+      "gpa": {
+        "salt": "0x4522513eb9432e97965a7035080f3fd9",
+        "proof": [
+          "0x4e16b7c702dbbc85462251a263d7f268a6a0a99739cc4e28dcf2aca0cb646d3c",
+          "0xcc05588c1d52fa9379bc08ae11f4bc28a2c22069ad4e1a91c56d64dd2ff52d85",
+          "0x85b8914daa79f5d21bfde91a9d08712ed7ff263eebc836bd491d5f03aad05556"
+        ]
+      },
+      "graduationDate": {
+        "salt": "0xa403c6a62f6eddc5ed17fcd10b13a897",
+        "proof": [
+          "0x3c66b18da511e680f09b26b572b617f0fce6ea04b9f263921cd7c27bd9efcadc",
+          "0xf49978e8f79983a50c2c16e6adef55c7cffd6a1c98e1e0bed5abaf92302cf026",
+          "0x9546d70c2db6dc87f01815be706a9289d2ed46719e233fee914875ea61035c7f"
+        ]
+      },
+      "studentId": {
+        "salt": "0xb88b3db9fea123ee62ad2d89511a4dd6",
+        "proof": [
+          "0xaf72a85451b01ea7924868d76de3ddf96d6e4e928403d539898fad8c800e4021",
+          "0xf49978e8f79983a50c2c16e6adef55c7cffd6a1c98e1e0bed5abaf92302cf026",
+          "0x9546d70c2db6dc87f01815be706a9289d2ed46719e233fee914875ea61035c7f"
+        ]
+      },
+      "dateOfBirth": {
+        "salt": "0x9305043f44562e8cd326d63eaaa011ee",
+        "proof": [
+          "0xb58809aab8b3c5b08ef7cf3418633a67551a6d4838571749eeb149a75e90a3d7",
+          "0x9546d70c2db6dc87f01815be706a9289d2ed46719e233fee914875ea61035c7f"
+        ]
+      }
+    }
+  }
+}

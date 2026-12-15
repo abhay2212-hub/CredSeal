@@ -1,0 +1,99 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+  ],
+  "type": [
+    "VerifiableCredential",
+    "CredSealCredential"
+  ],
+  "id": "urn:uuid:50c57bde-5935-46f7-99db-241680a84608",
+  "name": "Master of Science",
+  "issuer": {
+    "id": "did:pkh:eip155:31337:0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "name": "Kaveri Institute of Technology"
+  },
+  "validFrom": "2026-12-15T15:46:34.620Z",
+  "credentialSubject": {
+    "name": "Omar Haddad",
+    "degree": "Master of Science",
+    "major": "Structural Engineering",
+    "gpa": "3.8 / 4.0",
+    "graduationDate": "2025-11-30",
+    "studentId": "KIT-M-2023-088",
+    "dateOfBirth": "1998-08-02"
+  },
+  "proof": {
+    "type": "CredSealMerkleAnchor2026",
+    "chainId": 31337,
+    "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "batchRoot": "0x04b48357df027f1786e9af5d5ad572ffe9a532723a220c946949ae6ef4c96cde",
+    "batchProof": [],
+    "fieldRoot": "0xcb57c72caaa515b447439753ef58bef91902372abc4e5113f0e634d93c33905a",
+    "fieldOrder": [
+      "name",
+      "degree",
+      "major",
+      "gpa",
+      "graduationDate",
+      "studentId",
+      "dateOfBirth"
+    ],
+    "disclosures": {
+      "name": {
+        "salt": "0xa35f740eb3bcf81d703fe5a2dc6ad51a",
+        "proof": [
+          "0xa8885591e3f930091eb2afbfa14ae09f1414124bc14b192fcf763b0f09644443",
+          "0x1e2fbe6eb07bd895c6c6eadfb8d0758ab4dc94e8a6fac4ae4a4c6ceb1e4d6fba",
+          "0x1ea827787c6510f7d8b01a097622db1df252b8d2368c469a77804b55f3dc08ad"
+        ]
+      },
+      "degree": {
+        "salt": "0xe347204b203ea890da95c1840858971a",
+        "proof": [
+          "0x66f6111c3b98c972e0f26163aad550683ea613ad0ffc0e7c2c62b13866ad2784",
+          "0x1e2fbe6eb07bd895c6c6eadfb8d0758ab4dc94e8a6fac4ae4a4c6ceb1e4d6fba",
+          "0x1ea827787c6510f7d8b01a097622db1df252b8d2368c469a77804b55f3dc08ad"
+        ]
+      },
+      "major": {
+        "salt": "0xea8268cd7baf52cb852408a27904a0b5",
+        "proof": [
+          "0x4646f20e73b2b68455447b8948ccd341d6c838c55e2a01f3a100ae098e0aadd2",
+          "0x93569bd3366f70b2687cf623daabb2814f727b79ee2fde1d536c453fc6dde695",
+          "0x1ea827787c6510f7d8b01a097622db1df252b8d2368c469a77804b55f3dc08ad"
+        ]
+      },
+      "gpa": {
+        "salt": "0xc1d92ef099b9258cef72b71787e957c9",
+        "proof": [
+          "0xf277356712c997b6542ab4fcbaafc6d822096c8be5485f516d34b88cd1142004",
+          "0x93569bd3366f70b2687cf623daabb2814f727b79ee2fde1d536c453fc6dde695",
+          "0x1ea827787c6510f7d8b01a097622db1df252b8d2368c469a77804b55f3dc08ad"
+        ]
+      },
+      "graduationDate": {
+        "salt": "0xb1c85f7b51f5de7af481726f17681df8",
+        "proof": [
+          "0x3d3c99b678d470f9c9a20e6636db185f906a952754857e8a0cc972586e239576",
+          "0x2eb184448d72056e32cae0cac8f9d71c63f95aaf2666786a8361f4b4d5a6d1c6",
+          "0x5d3947d086c952235f8c96fc1f9b6c36ef40f30362894b7d4167c89aab607062"
+        ]
+      },
+      "studentId": {
+        "salt": "0x572cf8aec596d00605d8e2582ba2b266",
+        "proof": [
+          "0xc22e2818d085134fcb93bdb6016b108f95a66545c9c728c925cdd8a0adda8ecf",
+          "0x2eb184448d72056e32cae0cac8f9d71c63f95aaf2666786a8361f4b4d5a6d1c6",
+          "0x5d3947d086c952235f8c96fc1f9b6c36ef40f30362894b7d4167c89aab607062"
+        ]
+      },
+      "dateOfBirth": {
+        "salt": "0x1998c42395279782fcdecf99b9f514f3",
+        "proof": [
+          "0x0d50e9145a0b71c0c7c52547fc196ca1bef5f31b8a6dd58326530f017d6b6e9e",
+          "0x5d3947d086c952235f8c96fc1f9b6c36ef40f30362894b7d4167c89aab607062"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "11155111": {
+    "name": "Ethereum Sepolia",
+    "short": "Sepolia",
+    "rpc": "https://ethereum-sepolia-rpc.publicnode.com",
+    "explorer": "https://sepolia.etherscan.io",
+    "faucet": "https://cloud.google.com/application/web3/faucet/ethereum/sepolia",
+    "currency": { "name": "Sepolia Ether", "symbol": "ETH", "decimals": 18 },
+    "testnet": true
+  },
+  "84532": {
+    "name": "Base Sepolia",
+    "short": "Base Sepolia",
+    "rpc": "https://sepolia.base.org",
+    "explorer": "https://sepolia.basescan.org",
+    "faucet": "https://docs.base.org/base-chain/tools/network-faucets",
+    "currency": { "name": "Sepolia Ether", "symbol": "ETH", "decimals": 18 },
+    "testnet": true
+  },
+  "80002": {
+    "name": "Polygon Amoy",
+    "short": "Amoy",
+    "rpc": "https://polygon-amoy-bor-rpc.publicnode.com",
+    "explorer": "https://amoy.polygonscan.com",
+    "faucet": "https://faucet.polygon.technology",
+    "currency": { "name": "POL", "symbol": "POL", "decimals": 18 },
+    "testnet": true
+  },
+  "31337": {
+    "name": "Local development chain",
+    "short": "Local",
+    "rpc": "http://127.0.0.1:8545",
+    "explorer": null,
+    "faucet": null,
+    "currency": { "name": "Ether", "symbol": "ETH", "decimals": 18 },
+    "testnet": true,
+    "dev": true
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+  ],
+  "type": [
+    "VerifiableCredential",
+    "CredSealCredential"
+  ],
+  "id": "urn:uuid:47610f46-bdd4-4431-bdf9-cb1cb17334b6",
+  "name": "Doctor of Philosophy",
+  "issuer": {
+    "id": "did:pkh:eip155:31337:0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+    "name": "Pinnacle Global University"
+  },
+  "validFrom": "2026-12-15T15:46:34.743Z",
+  "credentialSubject": {
+    "name": "Vikram Rao",
+    "degree": "Doctor of Philosophy",
+    "major": "Business Administration",
+    "gpa": "4.0 / 4.0",
+    "graduationDate": "2026-02-01",
+    "dateOfBirth": "1985-09-09"
+  },
+  "proof": {
+    "type": "CredSealMerkleAnchor2026",
+    "chainId": 31337,
+    "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "batchRoot": "0xb80ff69511f4079279db259abf59434ae3519aa3a8bb762d071ae215d5a40964",
+    "batchProof": [],
+    "fieldRoot": "0x2ba5744d3738deef3617f2b15c292f5125419fb3033b385f9122f99ae91019e1",
+    "fieldOrder": [
+      "name",
+      "degree",
+      "major",
+      "gpa",
+      "graduationDate",
+      "dateOfBirth"
+    ],
+    "disclosures": {
+      "name": {
+        "salt": "0x996f469c10248b48d61f75d21ee3ce17",
+        "proof": [
+          "0x40f14ca972e7a62396b7f4a97d1e487044e815ba3ab3b21ca1081a7dbe5d507d",
+          "0xec93488258e7ddd33694fb3da1664555cfc49249feee298f88e51a88ae29eb91",
+          "0x1174af28f5fea16c22ecfe0f88f19f3627ec607a06a45016806b518e09e3e2f3"
+        ]
+      },
+      "degree": {
+        "salt": "0x960a984cd6dd87da20815a5785abb1b8",
+        "proof": [
+          "0xa91aabdb8d57d149dafbfe40b77aec2ed758fcc5a59bdfdf5a6cf3631cbddbf9",
+          "0xec93488258e7ddd33694fb3da1664555cfc49249feee298f88e51a88ae29eb91",
+          "0x1174af28f5fea16c22ecfe0f88f19f3627ec607a06a45016806b518e09e3e2f3"
+        ]
+      },
+      "major": {
+        "salt": "0x05cf03e55c09bb0c052d325bf2bb80bd",
+        "proof": [
+          "0x868643c9ae8b53c28a534aa65dc11944230d0d19ee88c156223e5d713c42d82f",
+          "0x01384c52b11741b6cf58d5859490c7650f3ff7e18fb3debc3b4510c2d03f3c13",
+          "0x1174af28f5fea16c22ecfe0f88f19f3627ec607a06a45016806b518e09e3e2f3"
+        ]
+      },
+      "gpa": {
+        "salt": "0x24241a9335c96124efc1ed0a873cb830",
+        "proof": [
+          "0x9da4ef41987b2284704fb0df3925e436bce955a544d82ff0da0856f52a0ad888",
+          "0x01384c52b11741b6cf58d5859490c7650f3ff7e18fb3debc3b4510c2d03f3c13",
+          "0x1174af28f5fea16c22ecfe0f88f19f3627ec607a06a45016806b518e09e3e2f3"
+        ]
+      },
+      "graduationDate": {
+        "salt": "0x364f255c6de4af35a98ea1566e35c7d7",
+        "proof": [
+          "0xb9fbfeecc17df1c282002c218e2adb7addff1f965ad94391086867c09600ca28",
+          "0xe16fa4cc6070f839398d472bb70630283482e0aef8b4b25f674b03237553c661"
+        ]
+      },
+      "dateOfBirth": {
+        "salt": "0x9f5bbd37edb03468d32f875ec820b8a8",
+        "proof": [
+          "0x055c95665768925df2dcd61dc4fdcf03a61ba7dd3f88140fce8790f68c881bfd",
+          "0xe16fa4cc6070f839398d472bb70630283482e0aef8b4b25f674b03237553c661"
+        ]
+      }
+    }
+  }
+}

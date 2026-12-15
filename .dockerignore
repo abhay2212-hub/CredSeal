@@ -1,0 +1,10 @@
+node_modules
+artifacts
+cache
+data
+samples
+web/dist
+web/public/demo-credentials.json
+web/public/deployments.json
+.env
+.claude
